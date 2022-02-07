@@ -5,7 +5,7 @@
 * Género: aventura y plataformas
 * Plataformas objetivo: PC.
 * Estilo gráfico: 2D.
-* Sinopsis: Kairy necesita recolectar todo el sushi desaparecido, ¿Logrará consiguirlo?
+* Sinopsis: Kairy necesita recolectar todo el sushi desaparecido, ¿logrará conseguirlo?
 * Público: +12
 
 
