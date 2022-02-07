@@ -24,7 +24,7 @@ En el juego, Mario es retratado como un fontanero ítalo-estadounidense que, jun
 
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
-**Kairy** es un videojuego de plataformas y aventura. Su misión es llegar al final de cada nivel recolectando el sushi desaparecido e intentar que los enemigos no la maten con la ayuda de una katana y un arco.
+**Kairy** es un videojuego de plataformas y aventura. Su misión es llegar al final de cada nivel rescatando el sushi desaparecido e intentar que los enemigos(Ohashi) no la maten con la ayuda de una katana y un arco.
 
 
 ## INTERFACES ##
@@ -41,7 +41,7 @@ En el juego, Mario es retratado como un fontanero ítalo-estadounidense que, jun
 
 ### Condiciones de victoria y derrota ###
 
-El juego terminará cuando recolectes todo el sushi desaparecido de todos los niveles disponibles.
+El juego terminará cuando rescates todo el sushi desaparecido de todos los niveles disponibles.
 
 ## MECÁNICAS BÁSICAS ## 
 
@@ -64,26 +64,28 @@ Perspectiva 2D.
 ### Personajes principales ###
 * **Kairy**: joven sushiwoman encargada de recolectar el sushi desaparecido.
 <p align="center">
-<img src="https://unity.com/sites/default/files/styles/cards_16_9/public/2018-01/projects-2d.png.jpg?itok=-MPZ88Ke alt="Kairy" width="500px">
+<img src="https://unity.com/sites/default/files/styles/cards_16_9/public/2018-01/projects-2d.png.jpg?itok=-MPZ88Ke" alt="Kairy" width="500px">
 </p>
 <p align="center"><i>Ejemplo personaje Kairy</i></p>
 
 * **Sushi**: sushi que hay que recolectar para ganar el nivel.
-<p align="center">
-<img src="https://media.istockphoto.com/vectors/set-of-cute-funny-sushi-and-sashimi-cartoon-japanese-food-kawaii-on-vector-id1195782716?k=20&m=1195782716&s=170667a&w=0&h=dt1lsxIgbBchMAROAB-_L53N8sOyyqRvpQeYPsHrays=" alt="Sushi1" width="500px>
-</p>
 
+<p align="center">
+<img src="https://i.pinimg.com/originals/2d/ae/d2/2daed27fb718fb0fb8749ae0f1d677e0.jpg" alt="Sushi" width="500px">
+</p>
 <p align="center"><i>Ejemplo Sushi</i></p>
 
 
 ### Enemigo ###
 
-* **Ohashi**: palillos japoneses que te atacarán por querer llevarte el sushi.
+* **Ohashi**: palillos japoneses que te atacarán por querer rescatar el sushi.
 
 <p align="center">
-<img src="https://image.freepik.com/vector-gratis/sushi-ilustracion-icono-dibujos-animados-palillos-concepto-icono-comida-japonesa-aislado-estilo-dibujos-animados-plana_138676-1721.jpg" alt="Palillos" width="400px>
+<img src="https://image.freepik.com/vector-gratis/sushi-palillos-ilustracion-vectorial_110233-638.jpg" alt="Palillos" width="500px">
 </p>
 <p align="center"><i>Ejemplo Ohashi</i></p>
+
+
 
 
 ## OBJETOS ## 
@@ -109,10 +111,14 @@ Perspectiva 2D.
 </p>
 <p align="center"><i>Ejemplo niveles</i></p>
 
+## SISTEMA DE COMBATE ## 
+
+### Mecánicas básicas de combate ###
+
+**Atacar**: Kairy atacará con la katana y su arco a los Ohashi.
+
+
 
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO #
-
-
-
-
+Kairy acude a su trabajo como todos los días pero los Ohashi la atacan y se llevan todo el sushi. Su misión es buscar el sushi y rescatarlo de las manos de los Ohashi. Para ello Kairy irá armada con una katana y un arco.
 
