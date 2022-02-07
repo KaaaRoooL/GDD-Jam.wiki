@@ -24,7 +24,7 @@ En el juego, Mario es retratado como un fontanero ítalo-estadounidense que, jun
 
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
-**Kairy** es un videojuego de plataformas y aventura. Su misión es llegar al final de cada nivel rescatando el sushi desaparecido e intentar que los enemigos(Ohashi) no la maten con la ayuda de una katana y un arco.
+**Kairy** es un videojuego de plataformas y aventura. Su misión es llegar al final de cada nivel rescatando el sushi desaparecido con la ayuda de una katana y un arco e intentar que los enemigos(Ohashi) no la maten.
 
 
 ## INTERFACES ##
@@ -32,7 +32,7 @@ En el juego, Mario es retratado como un fontanero ítalo-estadounidense que, jun
 <p align="center"><img src="https://4.bp.blogspot.com/-Ii3eOxEvcP0/WoB3ByA6AKI/AAAAAAAAAb8/MXq2qBkA40wmCECSXzBNDJB-res5PNAegCK4BGAYYCw/s1600/Screenshot_20180211_130145.png" alt="Menu" width="550px"></p>
 <p align="center"><i>Ejemplo menú principal</i></p>
 
-* **Nuevo juego**: crear nueva partida.
+* **Iniciar juego**: iniciar nuevo juego.
 * **Créditos**: créditos del juego.
 * **Salir**: salir del juego.
 
@@ -87,7 +87,6 @@ Perspectiva 2D.
 
 
 
-
 ## OBJETOS ## 
 ### Armas ###
 * **Katana**:
@@ -118,7 +117,6 @@ Perspectiva 2D.
 **Atacar**: Kairy atacará con la katana y su arco a los Ohashi.
 
 
-
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO #
-Kairy acude a su trabajo como todos los días pero los Ohashi la atacan y se llevan todo el sushi. Su misión es buscar el sushi y rescatarlo de las manos de los Ohashi. Para ello Kairy irá armada con una katana y un arco.
+Kairy, una sushiwoman acude a su trabajo como todos los días pero los Ohashi la atacan y se llevan todo el sushi. Su misión es buscar el sushi y rescatarlo de las "manos" de los Ohashi. Para ello Kairy irá armada con una katana y un arco.
 
