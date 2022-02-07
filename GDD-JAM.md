@@ -106,7 +106,7 @@ Perspectiva 2D.
 
 <p align="center">
 <img src="https://www.devuego.es/blog/wp-content/uploads/2019/03/Spoorky-6-1024x576.jpg" alt="Arco" width="400px">
-<img src="http://www.idesigner.es/uploads/images/celeste.png" alt="Arco" width="400px">
+<img src="http://www.idesigner.es/uploads/images/celeste.png" alt="Arco" width="465px">
 </p>
 <p align="center"><i>Ejemplo niveles</i></p>
 
