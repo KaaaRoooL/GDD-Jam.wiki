@@ -14,8 +14,8 @@
 ## Super Mario Bros ##
 
 <p align="center">
-<img src="https://ichef.bbci.co.uk/news/640/cpsprodpb/F98B/production/_99838836_mario976.jpg" alt="M1" width="420px">
-<img src="https://fs-prod-cdn.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_SuperMarioBros_image1600w.jpg" alt="M2" width="472px">
+<img src="https://ichef.bbci.co.uk/news/640/cpsprodpb/F98B/production/_99838836_mario976.jpg" alt="M1" width="350px">
+<img src="https://fs-prod-cdn.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_SuperMarioBros_image1600w.jpg" alt="M2" width="394px">
 </p>
 
 Mario Bros es un videojuego de arcade desarrollado por Nintendo en el año 1983. Fue creado por Shigeru Miyamoto. 
